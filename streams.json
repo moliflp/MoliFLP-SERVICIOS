@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-02T01:04:04.435Z",
-  "total": 1472270,
+  "actualizado": "2026-12-03T06:08:15.610Z",
+  "total": 1472272,
   "porDia": "2 K",
   "plataformas": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "nombre": "YouTube",
-      "valor": 99984
+      "valor": 99986
     },
     {
       "nombre": "SoundCloud",
