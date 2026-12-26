@@ -1,15 +1,15 @@
 {
-  "actualizado": "2026-12-25T12:59:03.010Z",
-  "total": 1511642,
+  "actualizado": "2026-12-26T12:21:10.505Z",
+  "total": 1515702,
   "porDia": "2 K",
   "plataformas": [
     {
       "nombre": "Spotify",
-      "valor": 1409598
+      "valor": 1413621
     },
     {
       "nombre": "YouTube",
-      "valor": 100418
+      "valor": 100455
     },
     {
       "nombre": "SoundCloud",
@@ -20,17 +20,17 @@
     {
       "titulo": "Guaya Guaya (Remix Mambo)",
       "con": "RmzProd",
-      "streams": 1346383
+      "streams": 1350393
     },
     {
       "titulo": "Menina de Vermelho (Spanish Version)",
       "con": "Papi Vins, RmzProd y CocoJR",
-      "streams": 84381
+      "streams": 84419
     },
     {
       "titulo": "Reina de Mis Fantasías",
       "con": "Manuel Risoto",
-      "streams": 80757
+      "streams": 80769
     }
   ]
 }
